@@ -1,2 +1,2 @@
 Welcome to the ITEA wiki!
-test will wokr
+test will wok now
