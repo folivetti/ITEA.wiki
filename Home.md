@@ -1,2 +1,2 @@
 Welcome to the ITEA wiki!
-test will wok now a b
+test will wok now a b c
